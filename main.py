@@ -1,12 +1,12 @@
 from data import create_data
 from diagram import show_histogram
-from statistics import analyze_prices
+from statistics import calculate_statistics
 
 gaming_data = create_data()
 
 print("Antal personer:", len(gaming_data))
 
-mean, median, mode = analyze_prices(gaming_data)
+mean, median, mode = (gaming_data)
 
 print("Mean:", mean)
 print("Median:", median)
