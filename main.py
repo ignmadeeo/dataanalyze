@@ -1,11 +1,15 @@
-
-
 from data import create_data
 from diagram import show_histogram
+from statistics import analyze_prices
 
-analyze_data = create_data()
+gaming_data = create_data()
 
-print("hur många värden:", len(analyze_data))
-print("första 10 V:", analyze_data[:10])
+print("Antal personer:", len(gaming_data))
 
-show_histogram(analyze_data)
+mean, median, mode = analyze_prices(gaming_data)
+
+print("Mean:", mean)
+print("Median:", median)
+print("Mode:", mode)
+
+show_histogram(gaming_data)
