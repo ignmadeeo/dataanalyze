@@ -7,4 +7,4 @@ def show_histogram(game_hours):
     plt.xlabel("Antal timmar")
     plt.ylabel("Antal personer")
 
-    plt.show()
+    plt.show() #
